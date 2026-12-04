@@ -1,0 +1,6 @@
+npx skills add https://github.com/vercel-labs/skills --skill find-skills
+npx skills add https://github.com/vercel-labs/agent-browser --skill agent-browser
+npx skills add https://github.com/mattpocock/skills --skill grill-me
+npx skills add https://github.com/mattpocock/skills --skill grill-with-docs
+npx skills add https://github.com/anthropics/skills --skill frontend-design
+npx skills add https://github.com/mattpocock/skills --skill code-review
