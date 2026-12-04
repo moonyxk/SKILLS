@@ -1,2 +1,1 @@
-# SKILLS
-My Repo for AI Skills
+Install all Skills From skill-list.txt
